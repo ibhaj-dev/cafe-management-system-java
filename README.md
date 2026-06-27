@@ -39,12 +39,12 @@ A simple Java console-based Cafe Management System developed using Core Java. Th
 
 2. Compile the program:
    ```bash
-   javac CafeManagementSystem.java
+   javac cafe.java
    ```
 
 3. Run the program:
    ```bash
-   java CafeManagementSystem
+   java cafe
    ```
 
 ## 📷 Sample Output
